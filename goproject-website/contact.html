@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | GOPROJECT - Bezpłatna Konsultacja</title>
+    <meta name="description" content="Skontaktuj się z GOPROJECT. Bezpłatna konsultacja projektu. Chojnice, Pomorskie, Kujawsko-Pomorskie.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-text">GOPROJECT</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Strona Główna</a></li>
+                <li><a href="about.html" class="nav-link">O Pracowni</a></li>
+                <li class="dropdown">
+                    <a href="#services" class="nav-link">Oferta ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="projects.html">Projekty i Adaptacje</a></li>
+                        <li><a href="supervision.html">Nadzór i Kierowanie</a></li>
+                        <li><a href="expertise.html">Ekspertyzy i Odbiory</a></li>
+                    </ul>
+                </li>
+                <li><a href="process.html" class="nav-link">Proces</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link cta-button active">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Skontaktuj się z nami</h1>
+            <p class="page-subtitle">Bezpłatna konsultacja Twojego projektu</p>
+        </div>
+    </header>
+
+    <section class="service-detail">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Dane kontaktowe</h2>
+                    <p>Masz pytania dotyczące swojej inwestycji? Chcesz umówić bezpłatną analizę działki lub wycenę usługi? Skontaktuj się z nami!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <strong>Adres</strong>
+                                <p>Chojnice, Woj. Pomorskie</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <strong>Email</strong>
+                                <p>kontakt@goproject.com.pl</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <strong>Telefon</strong>
+                                <p>+48 123 456 789</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <strong>Godziny pracy</strong>
+                                <p>Poniedziałek - Piątek: 8:00 - 17:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem;">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Obszar działania</h3>
+                        <p style="color: var(--text-muted);">Obsługujemy klientów w województwach: pomorskim, kujawsko-pomorskim oraz wielkopolskim. W szczególności:</p>
+                        <ul style="color: var(--text-muted); line-height: 2; margin-top: 1rem;">
+                            <li>Chojnice i okolice</li>
+                            <li>Tuchola, Świecie, Starogard Gdański</li>
+                            <li>Bydgoszcz, Toruń, Grudziądz</li>
+                            <li>Piła, Złotów, Wałcz</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Napisz do nas</h3>
+                        
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko *</label>
+                            <input type="text" id="name" name="name" required placeholder="Jan Kowalski">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="jan@przyklad.pl">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+48 123 456 789">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Zakres usługi</label>
+                            <select id="service" name="service">
+                                <option value="">Wybierz usługę</option>
+                                <option value="projects">Projekty i Adaptacje</option>
+                                <option value="supervision">Nadzór i Kierowanie Budową</option>
+                                <option value="expertise">Ekspertyzy i Odbiory</option>
+                                <option value="energy">Świadectwa Energetyczne</option>
+                                <option value="other">Inne</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Wiadomość *</label>
+                            <textarea id="message" name="message" required placeholder="Opisz krótko swoją inwestycję..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Wyślij wiadomość</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column"><h4>GOPROJECT</h4><p>Architektura. Inżynieria. Odpowiedzialność.</p></div>
+                <div class="footer-column"><h4>Oferta</h4><ul><li><a href="projects.html">Projekty i Adaptacje</a></li><li><a href="supervision.html">Nadzór i Kierowanie</a></li><li><a href="expertise.html">Ekspertyzy i Odbiory</a></li></ul></div>
+                <div class="footer-column"><h4>Kontakt</h4><ul><li>📍 Chojnice, Pomorskie</li><li>📧 kontakt@goproject.com.pl</li><li>📞 +48 123 456 789</li></ul></div>
+                <div class="footer-column"><h4>Obszar działania</h4><p>Chojnice, Pomorskie, Kujawsko-Pomorskie i okolice</p></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 GOPROJECT. Wszelkie prawa zastrzeżone.</p></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
